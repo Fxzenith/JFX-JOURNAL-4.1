@@ -1,0 +1,3 @@
+{
+  "/(dashboard)/trade-history/page": "app/(dashboard)/trade-history/page.js"
+}
