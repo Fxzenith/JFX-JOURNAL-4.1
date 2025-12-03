@@ -14,8 +14,26 @@
           "exportedName": "importTradesFromImage",
           "filename": "src/ai/flows/import-trades-from-image.ts"
         },
+        "app/(dashboard)/calculators/page": {
+          "moduleId": "[project]/.next-internal/server/app/(dashboard)/calculators/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/ai/flows/import-trades-from-image.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "importTradesFromImage",
+          "filename": "src/ai/flows/import-trades-from-image.ts"
+        },
         "app/(dashboard)/charts/page": {
           "moduleId": "[project]/.next-internal/server/app/(dashboard)/charts/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/ai/flows/import-trades-from-image.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "importTradesFromImage",
+          "filename": "src/ai/flows/import-trades-from-image.ts"
+        },
+        "app/(dashboard)/discipline/page": {
+          "moduleId": "[project]/.next-internal/server/app/(dashboard)/discipline/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/ai/flows/import-trades-from-image.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "importTradesFromImage",
+          "filename": "src/ai/flows/import-trades-from-image.ts"
+        },
+        "app/(dashboard)/goals-targets/page": {
+          "moduleId": "[project]/.next-internal/server/app/(dashboard)/goals-targets/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/ai/flows/import-trades-from-image.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
           "async": false,
           "exportedName": "importTradesFromImage",
           "filename": "src/ai/flows/import-trades-from-image.ts"
@@ -54,7 +72,10 @@
       "layer": {
         "app/(dashboard)/analytics/page": "action-browser",
         "app/(dashboard)/annotate/page": "action-browser",
+        "app/(dashboard)/calculators/page": "action-browser",
         "app/(dashboard)/charts/page": "action-browser",
+        "app/(dashboard)/discipline/page": "action-browser",
+        "app/(dashboard)/goals-targets/page": "action-browser",
         "app/(dashboard)/log-trade/page": "action-browser",
         "app/(dashboard)/notes/page": "action-browser",
         "app/(dashboard)/page": "action-browser",
