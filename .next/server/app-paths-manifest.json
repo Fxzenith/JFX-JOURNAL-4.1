@@ -1,1 +1,12 @@
-{}
+{
+  "/(dashboard)/analytics/page": "app/(dashboard)/analytics/page.js",
+  "/(dashboard)/annotate/page": "app/(dashboard)/annotate/page.js",
+  "/(dashboard)/charts/page": "app/(dashboard)/charts/page.js",
+  "/(dashboard)/log-trade/page": "app/(dashboard)/log-trade/page.js",
+  "/(dashboard)/notes/page": "app/(dashboard)/notes/page.js",
+  "/(dashboard)/page": "app/(dashboard)/page.js",
+  "/(dashboard)/tables-diagrams/page": "app/(dashboard)/tables-diagrams/page.js",
+  "/(dashboard)/trade-history/page": "app/(dashboard)/trade-history/page.js",
+  "/auth/page": "app/auth/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js"
+}
